@@ -1,6 +1,5 @@
 # 💫 About Me:
-I'm currently working on developing skills<br>I'm currently learning Computer Engineering<br>I'm looking to collaborate on new projects<br>I'm looking for help with projects <br><br>
-
+Computer Engineering Student | Java, C++, Python & C | Software Development | Problem Solving | Exploring New Technologies
 
 ## 🌐 Socials
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/viirrajjj) 
